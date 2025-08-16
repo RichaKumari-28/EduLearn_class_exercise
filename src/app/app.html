@@ -1,0 +1,20 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <div class="grid">
+    <div class="panel">
+      <!-- Event binding: listens for select event from course list -->
+      <app-course-list
+        [courses]="courses"
+        (select)="onSelect($event)">
+      </app-course-list>
+    </div>
+
+    <div class="panel">
+      <!-- Property binding: passes selected course to detail view -->
+      <app-course-detail
+        [course]="selectedCourse">
+      </app-course-detail>
+    </div>
+  </div>
+</div>

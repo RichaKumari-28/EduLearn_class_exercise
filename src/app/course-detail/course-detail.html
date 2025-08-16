@@ -1,0 +1,22 @@
+<ng-container *ngIf="course; else prompt">
+  <h2>Course Details</h2>
+
+  <label>
+    Title
+    <input [(ngModel)]="course.title" name="title" />
+  </label>
+
+  <label>
+    Author
+    <input [(ngModel)]="course.author" name="author" />
+  </label>
+
+  <label>
+    Description
+    <textarea [(ngModel)]="course.description" name="description" rows="4"></textarea>
+  </label>
+</ng-container>
+
+<ng-template #prompt>
+  <p class="muted">Select a course from the list to view details.</p>
+</ng-template>

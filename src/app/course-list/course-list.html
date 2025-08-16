@@ -1,0 +1,18 @@
+<p>course-list works!</p>
+<h2>Courses</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Author</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let c of courses">
+      <td>{{ c.title }}</td>
+      <td class="muted">{{ c.author }}</td>
+      <td><button (click)="selectCourse(c)">View Details</button></td>
+    </tr>
+  </tbody>
+</table>
